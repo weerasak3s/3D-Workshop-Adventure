@@ -1,0 +1,6 @@
+{
+  "name": "3D Workshop Adventure — ภารกิจพิชิตเครื่องมือช่าง",
+  "description": "เกมการเรียนรู้ 3 มิติห้องปฏิบัติการงานช่างสำหรับนักเรียนชั้น ม.1 รายวิชาการออกแบบและเทคโนโลยี พร้อมห้องเรียนออนไลน์หลายคน ตกแต่งตัวละคร 3 มิติ และภารกิจเรียนรู้เครื่องมือช่าง 8 ชนิด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
